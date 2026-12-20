@@ -6,20 +6,6 @@ settings:
     -
         id: onepage-info
         description: |
-            OnePage 基于 **Cupertino**，完整继承了其 Style Settings 自定义能力。
-
-            - **配色**：强调色、加粗提醒色、高亮浓度、彩色排版开关、彩色侧边栏；展开子组可逐项调标题色（6）、Callout 配色（14）、背景（5）、文字与控件灰阶（7）
-            - **排版**：内容宽度（含强制限宽）、正文行高
-            - **布局**：侧栏卡片留白/圆角；子组「侧栏行为」「标签页与状态栏」
-            - **演示**：演示模式（投屏）、演示字号、演示行宽
-            - **编辑器**：当前行高亮、属性面板、横幅、块宽、字体特性等
-            - **界面**：界面字号、图标尺寸、链接下划线
-            - **无障碍**：自适应模式、对比度、动效
-
-            配置较多，按上面的 7 个分组浏览即可；颜色类集中在「配色」下的 4 个折叠子组（标题色 / Callout 配色 / 背景色 / 文字与控件灰阶）。
-
-            默认值即 OnePage 设计固化值，无需配置即可开箱即用；标签页默认靠左。
-        description.en: |
             OnePage is built on **Cupertino** and inherits its full Style Settings customization.
 
             - **Colors**: accent, bold reminder color, highlight opacity, typographic color switch, tinted sidebar; expand sub-sections for headings (6), callouts (14), backgrounds (5) and text/surface shades (7)
@@ -33,22 +19,36 @@ settings:
             With this many options, browse the seven sections above; all color options live in the four collapsible sub-sections under Colors (headings, callouts, backgrounds, text & surfaces).
 
             Defaults match OnePage's fixed design — works out of the box without Style Settings; tabs default to left-aligned.
+        description.zh: |
+            OnePage 基于 **Cupertino**，完整继承了其 Style Settings 自定义能力。
+
+            - **配色**：强调色、加粗提醒色、高亮浓度、彩色排版开关、彩色侧边栏；展开子组可逐项调标题色（6）、Callout 配色（14）、背景（5）、文字与控件灰阶（7）
+            - **排版**：内容宽度（含强制限宽）、正文行高
+            - **布局**：侧栏卡片留白/圆角；子组「侧栏行为」「标签页与状态栏」
+            - **演示**：演示模式（投屏）、演示字号、演示行宽
+            - **编辑器**：当前行高亮、属性面板、横幅、块宽、字体特性等
+            - **界面**：界面字号、图标尺寸、链接下划线
+            - **无障碍**：自适应模式、对比度、动效
+
+            配置较多，按上面的 7 个分组浏览即可；颜色类集中在「配色」下的 4 个折叠子组（标题色 / Callout 配色 / 背景色 / 文字与控件灰阶）。
+
+            默认值即 OnePage 设计固化值，无需配置即可开箱即用；标签页默认靠左。
         type: info-text
         markdown: true
 
     -
         id: onepage-color
-        title: 配色
-        title.en: Colors
+        title: Colors
+        title.zh: 配色
         type: heading
         level: 1
         collapsed: true
     -
         id: onepage-accent
-        title: 强调色
-        title.en: Accent Color
-        description: '浅色「暖白纸张」默认 #0e6e63（深青），暗色「暖棕·冷锚」默认 #6db3a3（浅青）。修改后强调色、链接、按钮、图形视图等同步变化'
-        description.en: 'Light "Warm Paper" defaults to #0e6e63 (deep teal); dark "Warm Brown · Cool Anchor" defaults to #6db3a3 (light teal). Accent, links, buttons, and the graph view update together.'
+        title: Accent Color
+        title.zh: 强调色
+        description: 'Light "Warm Paper" defaults to #0e6e63 (deep teal); dark "Warm Brown · Cool Anchor" defaults to #6db3a3 (light teal). Accent, links, buttons, and the graph view update together.'
+        description.zh: '浅色「暖白纸张」默认 #0e6e63（深青），暗色「暖棕·冷锚」默认 #6db3a3（浅青）。修改后强调色、链接、按钮、图形视图等同步变化'
         type: variable-themed-color
         format: hsl-split
         alt-format:
@@ -62,20 +62,20 @@ settings:
         default-dark: '#6db3a3'
     -
         id: onepage-bold-color
-        title: 加粗强调色（提醒色）
-        title.en: Bold Accent Color
-        description: '正文加粗文字的颜色（浅色默认 #c2410c 深陶红，暗色默认 #e89a60）。想要微信公众号点赞那种橙色，直接换成你取的色值'
-        description.en: 'Color of bold text (light defaults to #c2410c, dark to #e89a60). To match the orange used by WeChat likes, paste the hex you picked.'
+        title: Bold Accent Color
+        title.zh: 加粗强调色（提醒色）
+        description: 'Color of bold text (light defaults to #c2410c, dark to #e89a60). To match the orange used by WeChat likes, paste the hex you picked.'
+        description.zh: '正文加粗文字的颜色（浅色默认 #c2410c 深陶红，暗色默认 #e89a60）。想要微信公众号点赞那种橙色，直接换成你取的色值'
         type: variable-themed-color
         format: hex
         default-light: '#c2410c'
         default-dark: '#e89a60'
     -
         id: onepage-highlight-opacity
-        title: 高亮浓度
-        title.en: Highlight Opacity
-        description: '「==高亮==」的底色浓度（Obsidian 1.14 的 6 种高亮色共用这一档）'
-        description.en: Background opacity of ==highlight== (shared by all six highlight colors in Obsidian 1.14).
+        title: Highlight Opacity
+        title.zh: 高亮浓度
+        description: Background opacity of ==highlight== (shared by all six highlight colors in Obsidian 1.14).
+        description.zh: '「==高亮==」的底色浓度（Obsidian 1.14 的 6 种高亮色共用这一档）'
         type: variable-number-slider
         default: 30
         min: 5
@@ -84,102 +84,102 @@ settings:
         format: '%'
     -
         id: onepage-typo-off
-        title: 关闭彩色排版
-        title.en: Disable Typographic Colors
-        description: 标题 / 加粗 / 斜体恢复正文颜色（默认按 OnePage 配色分层着色）
-        description.en: Headings / bold / italic fall back to the normal text color (defaults to OnePage's layered color scheme).
+        title: Disable Typographic Colors
+        title.zh: 关闭彩色排版
+        description: Headings / bold / italic fall back to the normal text color (defaults to OnePage's layered color scheme).
+        description.zh: 标题 / 加粗 / 斜体恢复正文颜色（默认按 OnePage 配色分层着色）
         type: class-toggle
         default: false
     -
         id: colorful-frame
-        title: 彩色侧边栏
-        title.en: Tinted Sidebar
-        description: 根据强调色给边栏叠加轻微染色（macOS 非透明模式）
-        description.en: Apply a subtle accent-based tint to the sidebars (macOS non-translucent).
+        title: Tinted Sidebar
+        title.zh: 彩色侧边栏
+        description: Apply a subtle accent-based tint to the sidebars (macOS non-translucent).
+        description.zh: 根据强调色给边栏叠加轻微染色（macOS 非透明模式）
         type: class-toggle
     -
         id: material-color
-        title: 动态配色
-        title.en: Dynamic Color
-        description: 根据强调色动态着色（主要影响移动端）
-        description.en: Dynamic theming based on the accent color (mainly affects mobile).
+        title: Dynamic Color
+        title.zh: 动态配色
+        description: Dynamic theming based on the accent color (mainly affects mobile).
+        description.zh: 根据强调色动态着色（主要影响移动端）
         type: class-toggle
 
     -
         id: onepage-heading-colors
-        title: 标题色（6）
-        title.en: Heading Colors (6)
-        description: '六档标题各自独立。只改看着不顺眼的那一档即可，默认是「暖白纸张 / 暖棕·冷锚」的原生色阶；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Six independent heading colors. Change only the ones you dislike; defaults are the Warm Paper / Warm Brown scales; the swatch in the picker is the default — click it to restore.'
+        title: Heading Colors (6)
+        title.zh: 标题色（6）
+        description: 'Six independent heading colors. Change only the ones you dislike; defaults are the Warm Paper / Warm Brown scales; the swatch in the picker is the default — click it to restore.'
+        description.zh: '六档标题各自独立。只改看着不顺眼的那一档即可，默认是「暖白纸张 / 暖棕·冷锚」的原生色阶；拾色器里的色块就是默认色，点一下即可恢复'
         type: heading
         level: 2
         collapsed: true
     -
         id: onepage-typo-h1
-        title: 一级标题
-        title.en: Heading 1
-        description: '默认 #1d345c（浅色） / #4f74af（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #1d345c (light) / #4f74af (dark); the swatch in the picker is the default — click it to restore.'
+        title: Heading 1
+        title.zh: 一级标题
+        description: 'Default #1d345c (light) / #4f74af (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #1d345c（浅色） / #4f74af（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#1d345c'
         default-dark: '#4f74af'
     -
         id: onepage-typo-h2
-        title: 二级标题
-        title.en: Heading 2
-        description: '默认 #52377a（浅色） / #8567bd（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #52377a (light) / #8567bd (dark); the swatch in the picker is the default — click it to restore.'
+        title: Heading 2
+        title.zh: 二级标题
+        description: 'Default #52377a (light) / #8567bd (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #52377a（浅色） / #8567bd（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#52377a'
         default-dark: '#8567bd'
     -
         id: onepage-canvas-default
-        title: '未着色的默认灰'
-        title.en: 'Uncolored Gray'
-        description: '没选颜色的卡片描边、连线、空位都走这个色（默认 #ada396 暖灰 / 暗色 #68615a）。原生是冷灰 #c0c0c0，在纸上发青；想更明显就调深一点'
-        description.en: 'Used by cards/edges/placeholders without a color (default #ada396 light / #68615a dark). Obsidian’s native #c0c0c0 is a cool gray that turns blue-ish on warm paper; darken it to make frames stronger.'
+        title: 'Uncolored Gray'
+        title.zh: '未着色的默认灰'
+        description: 'Used by cards/edges/placeholders without a color (default #ada396 light / #68615a dark). Obsidian’s native #c0c0c0 is a cool gray that turns blue-ish on warm paper; darken it to make frames stronger.'
+        description.zh: '没选颜色的卡片描边、连线、空位都走这个色（默认 #ada396 暖灰 / 暗色 #68615a）。原生是冷灰 #c0c0c0，在纸上发青；想更明显就调深一点'
         type: variable-themed-color
         format: hex
         default-light: '#ada396'
         default-dark: '#68615a'
     -
         id: onepage-typo-h3
-        title: 三级标题
-        title.en: Heading 3
-        description: '默认 #0e6e63（浅色） / #4e9a8a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #0e6e63 (light) / #4e9a8a (dark); the swatch in the picker is the default — click it to restore.'
+        title: Heading 3
+        title.zh: 三级标题
+        description: 'Default #0e6e63 (light) / #4e9a8a (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #0e6e63（浅色） / #4e9a8a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#0e6e63'
         default-dark: '#4e9a8a'
     -
         id: onepage-typo-h4
-        title: 四级标题
-        title.en: Heading 4
-        description: '默认 #ce5567（浅色） / #c0765e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #ce5567 (light) / #c0765e (dark); the swatch in the picker is the default — click it to restore.'
+        title: Heading 4
+        title.zh: 四级标题
+        description: 'Default #ce5567 (light) / #c0765e (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #ce5567（浅色） / #c0765e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#ce5567'
         default-dark: '#c0765e'
     -
         id: onepage-typo-h5
-        title: 五级标题
-        title.en: Heading 5
-        description: '默认 #9c6b1e（浅色） / #c99b5e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #9c6b1e (light) / #c99b5e (dark); the swatch in the picker is the default — click it to restore.'
+        title: Heading 5
+        title.zh: 五级标题
+        description: 'Default #9c6b1e (light) / #c99b5e (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #9c6b1e（浅色） / #c99b5e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#9c6b1e'
         default-dark: '#c99b5e'
     -
         id: onepage-typo-h6
-        title: 六级标题
-        title.en: Heading 6
-        description: '默认 #8a8378（浅色） / #8a8478（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #8a8378 (light) / #8a8478 (dark); the swatch in the picker is the default — click it to restore.'
+        title: Heading 6
+        title.zh: 六级标题
+        description: 'Default #8a8378 (light) / #8a8478 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #8a8378（浅色） / #8a8478（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#8a8378'
@@ -187,19 +187,19 @@ settings:
 
     -
         id: onepage-callout-colors
-        title: Callout 配色（15）
-        title.en: Callout Colors (15)
-        description: '14 个语义色一一对应 [!note] [!info] [!todo] [!summary] [!tip] [!important] [!success] [!question] [!warning] [!fail] [!error] [!bug] [!example] [!quote]；改单个不影响其它；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: '14 semantic colors, one per callout type. Changing one never affects the others; the swatch in the picker is the default — click it to restore.'
+        title: Callout Colors (15)
+        title.zh: Callout 配色（15）
+        description: '14 semantic colors, one per callout type. Changing one never affects the others; the swatch in the picker is the default — click it to restore.'
+        description.zh: '14 个语义色一一对应 [!note] [!info] [!todo] [!summary] [!tip] [!important] [!success] [!question] [!warning] [!fail] [!error] [!bug] [!example] [!quote]；改单个不影响其它；拾色器里的色块就是默认色，点一下即可恢复'
         type: heading
         level: 2
         collapsed: true
     -
         id: onepage-callout-tint
-        title: Callout 淡染强度
-        title.en: Callout Tint Strength
-        description: 'Callout 底色里主题色的占比；0 = 纯纸面（只保留内高光与投影），13 = OnePage 默认'
-        description.en: 'Share of the callout accent color in its background; 0 = plain paper (only inner highlight and shadow remain), 13 = OnePage default.'
+        title: Callout Tint Strength
+        title.zh: Callout 淡染强度
+        description: 'Share of the callout accent color in its background; 0 = plain paper (only inner highlight and shadow remain), 13 = OnePage default.'
+        description.zh: 'Callout 底色里主题色的占比；0 = 纯纸面（只保留内高光与投影），13 = OnePage 默认'
         type: variable-number-slider
         default: 13
         min: 0
@@ -208,140 +208,140 @@ settings:
         format: '%'
     -
         id: onepage-callout-default
-        title: note（默认）
-        title.en: note (default)
-        description: '默认 #3d6b85（浅色） / #7fa7c4（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #3d6b85 (light) / #7fa7c4 (dark); the swatch in the picker is the default — click it to restore.'
+        title: note (default)
+        title.zh: note（默认）
+        description: 'Default #3d6b85 (light) / #7fa7c4 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #3d6b85（浅色） / #7fa7c4（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#3d6b85'
         default-dark: '#7fa7c4'
     -
         id: onepage-callout-info
-        title: info（信息）
-        title.en: info
-        description: '默认 #3d6b85（浅色） / #7fa7c4（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #3d6b85 (light) / #7fa7c4 (dark); the swatch in the picker is the default — click it to restore.'
+        title: info
+        title.zh: info（信息）
+        description: 'Default #3d6b85 (light) / #7fa7c4 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #3d6b85（浅色） / #7fa7c4（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#3d6b85'
         default-dark: '#7fa7c4'
     -
         id: onepage-callout-todo
-        title: todo（待办）
-        title.en: todo
-        description: '默认 #4a6d8c（浅色） / #84a8c6（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #4a6d8c (light) / #84a8c6 (dark); the swatch in the picker is the default — click it to restore.'
+        title: todo
+        title.zh: todo（待办）
+        description: 'Default #4a6d8c (light) / #84a8c6 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #4a6d8c（浅色） / #84a8c6（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#4a6d8c'
         default-dark: '#84a8c6'
     -
         id: onepage-callout-summary
-        title: summary / abstract（摘要）
-        title.en: summary / abstract
-        description: '默认 #4e7a72（浅色） / #87b3a8（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #4e7a72 (light) / #87b3a8 (dark); the swatch in the picker is the default — click it to restore.'
+        title: summary / abstract
+        title.zh: summary / abstract（摘要）
+        description: 'Default #4e7a72 (light) / #87b3a8 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #4e7a72（浅色） / #87b3a8（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#4e7a72'
         default-dark: '#87b3a8'
     -
         id: onepage-callout-tip
-        title: tip / hint（提示）
-        title.en: tip / hint
-        description: '默认 #8a6a2c（浅色） / #c9a86a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #8a6a2c (light) / #c9a86a (dark); the swatch in the picker is the default — click it to restore.'
+        title: tip / hint
+        title.zh: tip / hint（提示）
+        description: 'Default #8a6a2c (light) / #c9a86a (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #8a6a2c（浅色） / #c9a86a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#8a6a2c'
         default-dark: '#c9a86a'
     -
         id: onepage-callout-important
-        title: important（重要）
-        title.en: important
-        description: '默认 #a97323（浅色） / #d3a765（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #a97323 (light) / #d3a765 (dark); the swatch in the picker is the default — click it to restore.'
+        title: important
+        title.zh: important（重要）
+        description: 'Default #a97323 (light) / #d3a765 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #a97323（浅色） / #d3a765（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#a97323'
         default-dark: '#d3a765'
     -
         id: onepage-callout-success
-        title: success / check（成功）
-        title.en: success / check
-        description: '默认 #4e7a4e（浅色） / #84b489（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #4e7a4e (light) / #84b489 (dark); the swatch in the picker is the default — click it to restore.'
+        title: success / check
+        title.zh: success / check（成功）
+        description: 'Default #4e7a4e (light) / #84b489 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #4e7a4e（浅色） / #84b489（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#4e7a4e'
         default-dark: '#84b489'
     -
         id: onepage-callout-question
-        title: question / help（疑问）
-        title.en: question / help
-        description: '默认 #6a5a85（浅色） / #ab97c8（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #6a5a85 (light) / #ab97c8 (dark); the swatch in the picker is the default — click it to restore.'
+        title: question / help
+        title.zh: question / help（疑问）
+        description: 'Default #6a5a85 (light) / #ab97c8 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #6a5a85（浅色） / #ab97c8（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#6a5a85'
         default-dark: '#ab97c8'
     -
         id: onepage-callout-warning
-        title: warning / caution（警告）
-        title.en: warning / caution
-        description: '默认 #a97323（浅色） / #d3a765（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #a97323 (light) / #d3a765 (dark); the swatch in the picker is the default — click it to restore.'
+        title: warning / caution
+        title.zh: warning / caution（警告）
+        description: 'Default #a97323 (light) / #d3a765 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #a97323（浅色） / #d3a765（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#a97323'
         default-dark: '#d3a765'
     -
         id: onepage-callout-fail
-        title: failure / fail（失败）
-        title.en: failure / fail
-        description: '默认 #a5523f（浅色） / #cb8272（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #a5523f (light) / #cb8272 (dark); the swatch in the picker is the default — click it to restore.'
+        title: failure / fail
+        title.zh: failure / fail（失败）
+        description: 'Default #a5523f (light) / #cb8272 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #a5523f（浅色） / #cb8272（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#a5523f'
         default-dark: '#cb8272'
     -
         id: onepage-callout-error
-        title: danger / error（危险）
-        title.en: danger / error
-        description: '默认 #9c4436（浅色） / #c76f5e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #9c4436 (light) / #c76f5e (dark); the swatch in the picker is the default — click it to restore.'
+        title: danger / error
+        title.zh: danger / error（危险）
+        description: 'Default #9c4436 (light) / #c76f5e (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #9c4436（浅色） / #c76f5e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#9c4436'
         default-dark: '#c76f5e'
     -
         id: onepage-callout-bug
-        title: bug（缺陷）
-        title.en: bug
-        description: '默认 #8b4a3c（浅色） / #b8827a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #8b4a3c (light) / #b8827a (dark); the swatch in the picker is the default — click it to restore.'
+        title: bug
+        title.zh: bug（缺陷）
+        description: 'Default #8b4a3c (light) / #b8827a (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #8b4a3c（浅色） / #b8827a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#8b4a3c'
         default-dark: '#b8827a'
     -
         id: onepage-callout-example
-        title: example（示例）
-        title.en: example
-        description: '默认 #57786f（浅色） / #8fb0a4（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #57786f (light) / #8fb0a4 (dark); the swatch in the picker is the default — click it to restore.'
+        title: example
+        title.zh: example（示例）
+        description: 'Default #57786f (light) / #8fb0a4 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #57786f（浅色） / #8fb0a4（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#57786f'
         default-dark: '#8fb0a4'
     -
         id: onepage-callout-quote
-        title: quote / cite（引用）
-        title.en: quote / cite
-        description: '默认 #7d7368（浅色） / #a89b8d（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #7d7368 (light) / #a89b8d (dark); the swatch in the picker is the default — click it to restore.'
+        title: quote / cite
+        title.zh: quote / cite（引用）
+        description: 'Default #7d7368 (light) / #a89b8d (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #7d7368（浅色） / #a89b8d（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#7d7368'
@@ -349,59 +349,59 @@ settings:
 
     -
         id: onepage-background-colors
-        title: 背景色（5）
-        title.en: Background Colors (5)
-        description: '纸面的三层（内容底 / 侧栏·菜单底 / 输入框·悬停底）+ 侧栏卡片 + 窗口留白。建议成套改，只改一层容易不协调；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'The three paper layers (content, sidebar/menu, input/hover) plus sidebar cards and window margins. Change them as a set to keep the hierarchy coherent; the swatch in the picker is the default — click it to restore.'
+        title: Background Colors (5)
+        title.zh: 背景色（5）
+        description: 'The three paper layers (content, sidebar/menu, input/hover) plus sidebar cards and window margins. Change them as a set to keep the hierarchy coherent; the swatch in the picker is the default — click it to restore.'
+        description.zh: '纸面的三层（内容底 / 侧栏·菜单底 / 输入框·悬停底）+ 侧栏卡片 + 窗口留白。建议成套改，只改一层容易不协调；拾色器里的色块就是默认色，点一下即可恢复'
         type: heading
         level: 2
         collapsed: true
     -
         id: onepage-bg-primary
-        title: 主背景（内容底）
-        title.en: Main Background
-        description: '默认 #faf7f1（浅色） / #262322（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #faf7f1 (light) / #262322 (dark); the swatch in the picker is the default — click it to restore.'
+        title: Main Background
+        title.zh: 主背景（内容底）
+        description: 'Default #faf7f1 (light) / #262322 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #faf7f1（浅色） / #262322（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#faf7f1'
         default-dark: '#262322'
     -
         id: onepage-bg-secondary
-        title: 次级背景（侧栏/菜单）
-        title.en: Secondary Background
-        description: '默认 #f3efe7（浅色） / #312e2d（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #f3efe7 (light) / #312e2d (dark); the swatch in the picker is the default — click it to restore.'
+        title: Secondary Background
+        title.zh: 次级背景（侧栏/菜单）
+        description: 'Default #f3efe7 (light) / #312e2d (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #f3efe7（浅色） / #312e2d（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#f3efe7'
         default-dark: '#312e2d'
     -
         id: onepage-bg-tertiary
-        title: 三级背景（输入框/悬停）
-        title.en: Tertiary Background
-        description: '默认 #ede8de（浅色） / #2f2b29（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #ede8de (light) / #2f2b29 (dark); the swatch in the picker is the default — click it to restore.'
+        title: Tertiary Background
+        title.zh: 三级背景（输入框/悬停）
+        description: 'Default #ede8de (light) / #2f2b29 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #ede8de（浅色） / #2f2b29（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#ede8de'
         default-dark: '#2f2b29'
     -
         id: onepage-sidebar-bg
-        title: 侧栏卡片底色
-        title.en: Sidebar Card
-        description: '默认 #f4f2ee（浅色） / #2d2a28（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #f4f2ee (light) / #2d2a28 (dark); the swatch in the picker is the default — click it to restore.'
+        title: Sidebar Card
+        title.zh: 侧栏卡片底色
+        description: 'Default #f4f2ee (light) / #2d2a28 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #f4f2ee（浅色） / #2d2a28（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#f4f2ee'
         default-dark: '#2d2a28'
     -
         id: onepage-window-bg
-        title: 窗口留白
-        title.en: Window Margin
-        description: '默认 #e9e9e9（浅色） / #1e1c1b（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #e9e9e9 (light) / #1e1c1b (dark); the swatch in the picker is the default — click it to restore.'
+        title: Window Margin
+        title.zh: 窗口留白
+        description: 'Default #e9e9e9 (light) / #1e1c1b (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #e9e9e9（浅色） / #1e1c1b（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#e9e9e9'
@@ -410,235 +410,235 @@ settings:
 
     -
         id: onepage-text-colors
-        title: 文字与控件灰阶（7）
-        title.en: Text & Surface Colors (7)
-        description: '正文 / 次要 / 弱化三级文字，加上 Obsidian 原生控件的四档明度阶。极端背景下（纯黑、纯白）建议一并微调，否则控件与文字层次会怪'
-        description.en: 'Three text levels plus the four surface shades used by native controls. With extreme backgrounds (pure black/white) tweak these together, or controls and text will lose their hierarchy.'
+        title: Text & Surface Colors (7)
+        title.zh: 文字与控件灰阶（7）
+        description: 'Three text levels plus the four surface shades used by native controls. With extreme backgrounds (pure black/white) tweak these together, or controls and text will lose their hierarchy.'
+        description.zh: '正文 / 次要 / 弱化三级文字，加上 Obsidian 原生控件的四档明度阶。极端背景下（纯黑、纯白）建议一并微调，否则控件与文字层次会怪'
         type: heading
         level: 2
         collapsed: true
     -
         id: onepage-text-normal
-        title: 正文
-        title.en: body text
-        description: '默认 #3d3730（浅色） / #cfc7bd（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #3d3730 (light) / #cfc7bd (dark); the swatch in the picker is the default — click it to restore.'
+        title: body text
+        title.zh: 正文
+        description: 'Default #3d3730 (light) / #cfc7bd (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #3d3730（浅色） / #cfc7bd（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#3d3730'
         default-dark: '#cfc7bd'
     -
         id: onepage-text-muted
-        title: 次要文字（属性名 / 状态栏）
-        title.en: secondary text
-        description: '默认 #857d70（浅色） / #948d83（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #857d70 (light) / #948d83 (dark); the swatch in the picker is the default — click it to restore.'
+        title: secondary text
+        title.zh: 次要文字（属性名 / 状态栏）
+        description: 'Default #857d70 (light) / #948d83 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #857d70（浅色） / #948d83（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#857d70'
         default-dark: '#948d83'
     -
         id: onepage-text-faint
-        title: 弱化文字（占位 / 行号）
-        title.en: faint text
-        description: '默认 #c0b8ab（浅色） / #6b665e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #c0b8ab (light) / #6b665e (dark); the swatch in the picker is the default — click it to restore.'
+        title: faint text
+        title.zh: 弱化文字（占位 / 行号）
+        description: 'Default #c0b8ab (light) / #6b665e (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #c0b8ab（浅色） / #6b665e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#c0b8ab'
         default-dark: '#6b665e'
     -
         id: onepage-base-00
-        title: 控件灰阶 00（最接近内容底）
-        title.en: surface 00
-        description: '默认 #f8f5ef（浅色） / #242120（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #f8f5ef (light) / #242120 (dark); the swatch in the picker is the default — click it to restore.'
+        title: surface 00
+        title.zh: 控件灰阶 00（最接近内容底）
+        description: 'Default #f8f5ef (light) / #242120 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #f8f5ef（浅色） / #242120（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#f8f5ef'
         default-dark: '#242120'
     -
         id: onepage-base-10
-        title: 控件灰阶 10
-        title.en: surface 10
-        description: '默认 #f2eee6（浅色） / #2b2725（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #f2eee6 (light) / #2b2725 (dark); the swatch in the picker is the default — click it to restore.'
+        title: surface 10
+        title.zh: 控件灰阶 10
+        description: 'Default #f2eee6 (light) / #2b2725 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #f2eee6（浅色） / #2b2725（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#f2eee6'
         default-dark: '#2b2725'
     -
         id: onepage-base-20
-        title: 控件灰阶 20
-        title.en: surface 20
-        description: '默认 #eae5db（浅色） / #2f2b29（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #eae5db (light) / #2f2b29 (dark); the swatch in the picker is the default — click it to restore.'
+        title: surface 20
+        title.zh: 控件灰阶 20
+        description: 'Default #eae5db (light) / #2f2b29 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #eae5db（浅色） / #2f2b29（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#eae5db'
         default-dark: '#2f2b29'
     -
         id: onepage-base-25
-        title: 控件灰阶 25（边框 / 阴影）
-        title.en: surface 25
-        description: '默认 #e2dcd0（浅色） / #34302e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #e2dcd0 (light) / #34302e (dark); the swatch in the picker is the default — click it to restore.'
+        title: surface 25
+        title.zh: 控件灰阶 25（边框 / 阴影）
+        description: 'Default #e2dcd0 (light) / #34302e (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #e2dcd0（浅色） / #34302e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#e2dcd0'
         default-dark: '#34302e'
     -
         id: onepage-mermaid
-        title: 'Mermaid 图表配色'
-        title.en: 'Mermaid Diagram Colors'
-        description: '默认跟随纸面、标题色与 Callout 墨色，一般不用改。想单独固定一套图表配色再打开下面的开关；强调色与 ::: 语义标签始终跟随「强调色 / Callout 配色」'
-        description.en: 'Follows the paper, heading colors and callout inks by default. Turn on the switch below to pin a separate palette; the accent and ::: tags keep following the Accent / Callout settings.'
+        title: 'Mermaid Diagram Colors'
+        title.zh: 'Mermaid 图表配色'
+        description: 'Follows the paper, heading colors and callout inks by default. Turn on the switch below to pin a separate palette; the accent and ::: tags keep following the Accent / Callout settings.'
+        description.zh: '默认跟随纸面、标题色与 Callout 墨色，一般不用改。想单独固定一套图表配色再打开下面的开关；强调色与 ::: 语义标签始终跟随「强调色 / Callout 配色」'
         type: heading
         level: 2
         collapsed: true
     -
         id: mermaid-custom
-        title: '自定义图表配色'
-        title.en: 'Custom Diagram Colors'
-        description: '打开后元素底 / 层带底 / 描边 / 文字 / 连线 / 分类色改用下面这组固定值，不再跟随主题变化；只改需要的那几项即可，其余保持默认'
-        description.en: 'Use the fixed palette below for fills, subgraphs, borders, text, edges and series colors. Change only what you need; the rest keep their defaults.'
+        title: 'Custom Diagram Colors'
+        title.zh: '自定义图表配色'
+        description: 'Use the fixed palette below for fills, subgraphs, borders, text, edges and series colors. Change only what you need; the rest keep their defaults.'
+        description.zh: '打开后元素底 / 层带底 / 描边 / 文字 / 连线 / 分类色改用下面这组固定值，不再跟随主题变化；只改需要的那几项即可，其余保持默认'
         type: class-toggle
         default: false
     -
         id: onepage-mermaid-surface
-        title: '元素底'
-        title.en: 'Node Fill'
-        description: '默认 #f7f4ed（浅色） / #2a2726（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #f7f4ed (light) / #2a2726 (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Node Fill'
+        title.zh: '元素底'
+        description: 'Default #f7f4ed (light) / #2a2726 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #f7f4ed（浅色） / #2a2726（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#f7f4ed'
         default-dark: '#2a2726'
     -
         id: onepage-mermaid-surface-alt
-        title: '层带底'
-        title.en: 'Subgraph Fill'
-        description: '默认 #f6f2eb（浅色） / #2d2a29（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #f6f2eb (light) / #2d2a29 (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Subgraph Fill'
+        title.zh: '层带底'
+        description: 'Default #f6f2eb (light) / #2d2a29 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #f6f2eb（浅色） / #2d2a29（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#f6f2eb'
         default-dark: '#2d2a29'
     -
         id: onepage-mermaid-border
-        title: '元素描边'
-        title.en: 'Node Border'
-        description: '默认 #dcd7cf（浅色） / #433f3b（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #dcd7cf (light) / #433f3b (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Node Border'
+        title.zh: '元素描边'
+        description: 'Default #dcd7cf (light) / #433f3b (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #dcd7cf（浅色） / #433f3b（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#dcd7cf'
         default-dark: '#433f3b'
     -
         id: onepage-mermaid-text
-        title: '元素文字'
-        title.en: 'Node Text'
-        description: '默认 #655e53（浅色） / #afa79d（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #655e53 (light) / #afa79d (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Node Text'
+        title.zh: '元素文字'
+        description: 'Default #655e53 (light) / #afa79d (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #655e53（浅色） / #afa79d（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#655e53'
         default-dark: '#afa79d'
     -
         id: onepage-mermaid-line
-        title: '连线'
-        title.en: 'Edges'
-        description: '默认 #928d87（浅色） / #837d77（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #928d87 (light) / #837d77 (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Edges'
+        title.zh: '连线'
+        description: 'Default #928d87 (light) / #837d77 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #928d87（浅色） / #837d77（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#928d87'
         default-dark: '#837d77'
     -
         id: onepage-mermaid-series
-        title: '分类色（饼图 / XY / git / 时间线）'
-        title.en: 'Series Colors'
-        description: '图表按顺序循环这 8 个颜色；默认取「彩色排版」的标题色与 Callout 墨色'
-        description.en: 'Charts cycle through these eight colors; defaults come from the heading colors and callout inks.'
+        title: 'Series Colors'
+        title.zh: '分类色（饼图 / XY / git / 时间线）'
+        description: 'Charts cycle through these eight colors; defaults come from the heading colors and callout inks.'
+        description.zh: '图表按顺序循环这 8 个颜色；默认取「彩色排版」的标题色与 Callout 墨色'
         type: heading
         level: 3
         collapsed: true
     -
         id: onepage-mermaid-color-1
-        title: '分类色 1（藏青）'
-        title.en: 'Series 1 (Navy)'
-        description: '默认 #6a7890（浅色） / #4f74af（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #1d345c (light) / #4f74af (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Series 1 (Navy)'
+        title.zh: '分类色 1（藏青）'
+        description: 'Default #1d345c (light) / #4f74af (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #6a7890（浅色） / #4f74af（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#6a7890'
         default-dark: '#4f74af'
     -
         id: onepage-mermaid-color-2
-        title: '分类色 2（玫红）'
-        title.en: 'Series 2 (Rose)'
-        description: '默认 #dd8e97（浅色） / #c0765e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #ce5567 (light) / #c0765e (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Series 2 (Rose)'
+        title.zh: '分类色 2（玫红）'
+        description: 'Default #ce5567 (light) / #c0765e (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #dd8e97（浅色） / #c0765e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#dd8e97'
         default-dark: '#c0765e'
     -
         id: onepage-mermaid-color-3
-        title: '分类色 3（深青）'
-        title.en: 'Series 3 (Teal)'
-        description: '默认 #619e95（浅色） / #4e9a8a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #0e6e63 (light) / #4e9a8a (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Series 3 (Teal)'
+        title.zh: '分类色 3（深青）'
+        description: 'Default #0e6e63 (light) / #4e9a8a (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #619e95（浅色） / #4e9a8a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#619e95'
         default-dark: '#4e9a8a'
     -
         id: onepage-mermaid-color-4
-        title: '分类色 4（赭石）'
-        title.en: 'Series 4 (Ochre)'
-        description: '默认 #bd9c68（浅色） / #c99b5e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #9c6b1e (light) / #c99b5e (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Series 4 (Ochre)'
+        title.zh: '分类色 4（赭石）'
+        description: 'Default #9c6b1e (light) / #c99b5e (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #bd9c68（浅色） / #c99b5e（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#bd9c68'
         default-dark: '#c99b5e'
     -
         id: onepage-mermaid-color-5
-        title: '分类色 5（紫）'
-        title.en: 'Series 5 (Purple)'
-        description: '默认 #8d7aa4（浅色） / #8567bd（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #52377a (light) / #8567bd (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Series 5 (Purple)'
+        title.zh: '分类色 5（紫）'
+        description: 'Default #52377a (light) / #8567bd (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #8d7aa4（浅色） / #8567bd（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#8d7aa4'
         default-dark: '#8567bd'
     -
         id: onepage-mermaid-color-6
-        title: '分类色 6（苔绿）'
-        title.en: 'Series 6 (Moss)'
-        description: '默认 #8aa687（浅色） / #84b489（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #4e7a4e (light) / #84b489 (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Series 6 (Moss)'
+        title.zh: '分类色 6（苔绿）'
+        description: 'Default #4e7a4e (light) / #84b489 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #8aa687（浅色） / #84b489（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#8aa687'
         default-dark: '#84b489'
     -
         id: onepage-mermaid-color-7
-        title: '分类色 7（钢蓝）'
-        title.en: 'Series 7 (Steel Blue)'
-        description: '默认 #7f9cab（浅色） / #7fa7c4（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #3d6b85 (light) / #7fa7c4 (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Series 7 (Steel Blue)'
+        title.zh: '分类色 7（钢蓝）'
+        description: 'Default #3d6b85 (light) / #7fa7c4 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #7f9cab（浅色） / #7fa7c4（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#7f9cab'
         default-dark: '#7fa7c4'
     -
         id: onepage-mermaid-color-8
-        title: '分类色 8（暖灰）'
-        title.en: 'Series 8 (Warm Gray)'
-        description: '默认 #b1aca2（浅色） / #8a8478（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #8a8378 (light) / #8a8478 (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Series 8 (Warm Gray)'
+        title.zh: '分类色 8（暖灰）'
+        description: 'Default #8a8378 (light) / #8a8478 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #b1aca2（浅色） / #8a8478（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#b1aca2'
@@ -646,17 +646,17 @@ settings:
 
     -
         id: onepage-canvas
-        title: Canvas 画布
-        title.en: Canvas
+        title: Canvas
+        title.zh: Canvas 画布
         type: heading
         level: 1
         collapsed: true
     -
         id: onepage-canvas-radius
-        title: 卡片圆角
-        title.en: Card Radius
-        description: '画布卡片 / 浮层的圆角（默认 10px）；0 = 直角'
-        description.en: 'Corner radius of canvas cards and floating bars (default 10px); 0 = square.'
+        title: Card Radius
+        title.zh: 卡片圆角
+        description: 'Corner radius of canvas cards and floating bars (default 10px); 0 = square.'
+        description.zh: '画布卡片 / 浮层的圆角（默认 10px）；0 = 直角'
         type: variable-number-slider
         default: 10
         min: 0
@@ -665,82 +665,82 @@ settings:
         format: px
     -
         id: canvas-label-outside
-        title: 分组标题画在框外
-        title.en: Group Label Outside
-        description: 默认画在分组边框上（骑线，下半截进框）；开启后回到原生位置（完全在框外上方）。分组内容贴到框顶时（图片/文件节点铺满）标签会被盖住，这时打开本项
-        description.en: 'By default the group label straddles the frame line (fieldset style). Turn on to restore the native position fully above the frame — useful when a group’s content is flush with its top edge (e.g. a full-bleed image node).'
+        title: Group Label Outside
+        title.zh: 分组标题画在框外
+        description: 'By default the group label straddles the frame line (fieldset style). Turn on to restore the native position fully above the frame — useful when a group’s content is flush with its top edge (e.g. a full-bleed image node).'
+        description.zh: 默认画在分组边框上（骑线，下半截进框）；开启后回到原生位置（完全在框外上方）。分组内容贴到框顶时（图片/文件节点铺满）标签会被盖住，这时打开本项
         type: class-toggle
 
     -
         id: onepage-canvas-colors
-        title: 预设色（六色 + 默认灰）
-        title.en: Color Presets
+        title: Color Presets
+        title.zh: 预设色（六色 + 默认灰）
         type: heading
         level: 2
         collapsed: true
     -
         id: canvas-custom
-        title: 自定义六色
-        title.en: Custom Presets
-        description: 默认跟随「Callout 配色 / 强调色 / 标题色」（改那些，画布跟着变）。打开本项才启用下面六个固定色（「未着色」的默认灰始终独立）
-        description.en: 'Off by default: the six presets follow your Callout ink / accent / heading colors. Turn on to use the six fixed colors below instead. The “uncolored” gray below is always independent.'
+        title: Custom Presets
+        title.zh: 自定义六色
+        description: 'Off by default: the six presets follow your Callout ink / accent / heading colors. Turn on to use the six fixed colors below instead. The “uncolored” gray below is always independent.'
+        description.zh: 默认跟随「Callout 配色 / 强调色 / 标题色」（改那些，画布跟着变）。打开本项才启用下面六个固定色（「未着色」的默认灰始终独立）
         type: class-toggle
     -
         id: onepage-canvas-solid-1
-        title: '色 1（陶红）'
-        title.en: 'Color 1 (Clay)'
-        description: '默认 #a5523f（浅色） / #cb8272（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #a5523f (light) / #cb8272 (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Color 1 (Clay)'
+        title.zh: '色 1（陶红）'
+        description: 'Default #a5523f (light) / #cb8272 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #a5523f（浅色） / #cb8272（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#a5523f'
         default-dark: '#cb8272'
     -
         id: onepage-canvas-solid-2
-        title: '色 2（赭金）'
-        title.en: 'Color 2 (Ochre)'
-        description: '默认 #a97323（浅色） / #d3a765（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #a97323 (light) / #d3a765 (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Color 2 (Ochre)'
+        title.zh: '色 2（赭金）'
+        description: 'Default #a97323 (light) / #d3a765 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #a97323（浅色） / #d3a765（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#a97323'
         default-dark: '#d3a765'
     -
         id: onepage-canvas-solid-3
-        title: '色 3（土黄）'
-        title.en: 'Color 3 (Sandy)'
-        description: '默认 #8a6a2c（浅色） / #c9a86a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #8a6a2c (light) / #c9a86a (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Color 3 (Sandy)'
+        title.zh: '色 3（土黄）'
+        description: 'Default #8a6a2c (light) / #c9a86a (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #8a6a2c（浅色） / #c9a86a（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#8a6a2c'
         default-dark: '#c9a86a'
     -
         id: onepage-canvas-solid-4
-        title: '色 4（苔绿）'
-        title.en: 'Color 4 (Moss)'
-        description: '默认 #4e7a4e（浅色） / #84b489（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #4e7a4e (light) / #84b489 (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Color 4 (Moss)'
+        title.zh: '色 4（苔绿）'
+        description: 'Default #4e7a4e (light) / #84b489 (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #4e7a4e（浅色） / #84b489（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#4e7a4e'
         default-dark: '#84b489'
     -
         id: onepage-canvas-solid-5
-        title: '色 5（深青）'
-        title.en: 'Color 5 (Deep Teal)'
-        description: '默认 #0e6e63（浅色） / #6db3a3（暗色）；拾色器里的色块就是默认色，点一下即可恢复。注意：它同时是「强调色」的默认值，但两者独立'
-        description.en: 'Default #0e6e63 (light) / #6db3a3 (dark); the swatch in the picker is the default — click it to restore. Same value as the default accent, but independent.'
+        title: 'Color 5 (Deep Teal)'
+        title.zh: '色 5（深青）'
+        description: 'Default #0e6e63 (light) / #6db3a3 (dark); the swatch in the picker is the default — click it to restore. Same value as the default accent, but independent.'
+        description.zh: '默认 #0e6e63（浅色） / #6db3a3（暗色）；拾色器里的色块就是默认色，点一下即可恢复。注意：它同时是「强调色」的默认值，但两者独立'
         type: variable-themed-color
         format: hex
         default-light: '#0e6e63'
         default-dark: '#6db3a3'
     -
         id: onepage-canvas-solid-6
-        title: '色 6（黛紫）'
-        title.en: 'Color 6 (Violet)'
-        description: '默认 #52377a（浅色） / #8567bd（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
-        description.en: 'Default #52377a (light) / #8567bd (dark); the swatch in the picker is the default — click it to restore.'
+        title: 'Color 6 (Violet)'
+        title.zh: '色 6（黛紫）'
+        description: 'Default #52377a (light) / #8567bd (dark); the swatch in the picker is the default — click it to restore.'
+        description.zh: '默认 #52377a（浅色） / #8567bd（暗色）；拾色器里的色块就是默认色，点一下即可恢复'
         type: variable-themed-color
         format: hex
         default-light: '#52377a'
@@ -748,17 +748,17 @@ settings:
 
     -
         id: onepage-canvas-ink
-        title: 浓度与几何
-        title.en: Density & Geometry
+        title: Density & Geometry
+        title.zh: 浓度与几何
         type: heading
         level: 2
         collapsed: true
     -
         id: onepage-canvas-card-border
-        title: 卡片描边
-        title.en: Card Border
-        description: '彩色卡片的描边浓度（canvas 色兑透明，默认 45%）；100% 就是原生那种满色 1px'
-        description.en: 'Border opacity of colored cards (canvas color over transparent, default 45%); 100% = the native full-strength 1px.'
+        title: Card Border
+        title.zh: 卡片描边
+        description: 'Border opacity of colored cards (canvas color over transparent, default 45%); 100% = the native full-strength 1px.'
+        description.zh: '彩色卡片的描边浓度（canvas 色兑透明，默认 45%）；100% 就是原生那种满色 1px'
         type: variable-number-slider
         default: 45
         min: 0
@@ -767,10 +767,10 @@ settings:
         format: '%'
     -
         id: onepage-canvas-card-fill
-        title: 卡片底色
-        title.en: Card Fill
-        description: '彩色卡片的底色浓度（默认 7%，与 Obsidian 原生一致）'
-        description.en: 'Fill opacity of colored cards (default 7%, same as native Obsidian).'
+        title: Card Fill
+        title.zh: 卡片底色
+        description: 'Fill opacity of colored cards (default 7%, same as native Obsidian).'
+        description.zh: '彩色卡片的底色浓度（默认 7%，与 Obsidian 原生一致）'
         type: variable-number-slider
         default: 7
         min: 0
@@ -779,10 +779,10 @@ settings:
         format: '%'
     -
         id: onepage-canvas-group-fill
-        title: 分组底色
-        title.en: Group Fill
-        description: '分组框的填充浓度（默认 5%）；0 = 只留发丝边框'
-        description.en: 'Fill opacity inside group frames (default 5%); 0 = hairline frame only.'
+        title: Group Fill
+        title.zh: 分组底色
+        description: 'Fill opacity inside group frames (default 5%); 0 = hairline frame only.'
+        description.zh: '分组框的填充浓度（默认 5%）；0 = 只留发丝边框'
         type: variable-number-slider
         default: 5
         min: 0
@@ -791,10 +791,10 @@ settings:
         format: '%'
     -
         id: onepage-canvas-hairline
-        title: 发丝线浓度
-        title.en: Hairline
-        description: '分组框 / 连线标签 / 画布浮层的描边浓度（默认 22%）'
-        description.en: 'Border opacity for group frames, edge labels and canvas floating bars (default 22%).'
+        title: Hairline
+        title.zh: 发丝线浓度
+        description: 'Border opacity for group frames, edge labels and canvas floating bars (default 22%).'
+        description.zh: '分组框 / 连线标签 / 画布浮层的描边浓度（默认 22%）'
         type: variable-number-slider
         default: 22
         min: 0
@@ -803,10 +803,10 @@ settings:
         format: '%'
     -
         id: onepage-canvas-dot
-        title: 背景点阵
-        title.en: Dot Grid
-        description: '画布背景点阵的浓度（默认 26%）；0 = 纯纸面'
-        description.en: 'Opacity of the canvas dot grid (default 26%); 0 = plain paper.'
+        title: Dot Grid
+        title.zh: 背景点阵
+        description: 'Opacity of the canvas dot grid (default 26%); 0 = plain paper.'
+        description.zh: '画布背景点阵的浓度（默认 26%）；0 = 纯纸面'
         type: variable-number-slider
         default: 26
         min: 0
@@ -815,10 +815,10 @@ settings:
         format: '%'
     -
         id: onepage-canvas-edge-width
-        title: 连线粗细
-        title.en: Edge Width
-        description: '连线线宽（默认 1.5px，原生 2px）'
-        description.en: 'Edge stroke width (default 1.5px; native is 2px).'
+        title: Edge Width
+        title.zh: 连线粗细
+        description: 'Edge stroke width (default 1.5px; native is 2px).'
+        description.zh: '连线线宽（默认 1.5px，原生 2px）'
         type: variable-number-slider
         default: 1.5
         min: 0.5
@@ -827,10 +827,10 @@ settings:
         format: px
     -
         id: onepage-canvas-label-size
-        title: 分组标题字号
-        title.en: Group Label Size
-        description: '分组标题字号（默认 1em = 与卡片同号；原生 1.5em）'
-        description.en: 'Group label font size (default 1em, i.e. card size; native is 1.5em).'
+        title: Group Label Size
+        title.zh: 分组标题字号
+        description: 'Group label font size (default 1em, i.e. card size; native is 1.5em).'
+        description.zh: '分组标题字号（默认 1em = 与卡片同号；原生 1.5em）'
         type: variable-number-slider
         default: 1
         min: 0.8
@@ -840,17 +840,17 @@ settings:
 
     -
         id: onepage-typography
-        title: 排版
-        title.en: Typography
+        title: Typography
+        title.zh: 排版
         type: heading
         level: 1
         collapsed: true
     -
         id: onepage-line-width
-        title: 内容宽度
-        title.en: Content Width
-        description: '开启「设置 → 编辑器 → 可读行长度」时的正文行宽（默认 700px）。该设置关闭时请同时打开下面的「强制限宽」'
-        description.en: 'Reading line width when Settings → Editor → Readable line length is on (default 700px). When that setting is off, also enable “Force Readable Width” below.'
+        title: Content Width
+        title.zh: 内容宽度
+        description: 'Reading line width when Settings → Editor → Readable line length is on (default 700px). When that setting is off, also enable “Force Readable Width” below.'
+        description.zh: '开启「设置 → 编辑器 → 可读行长度」时的正文行宽（默认 700px）。该设置关闭时请同时打开下面的「强制限宽」'
         type: variable-number-slider
         default: 700
         min: 480
@@ -859,18 +859,18 @@ settings:
         format: px
     -
         id: force-readable-width
-        title: 强制限宽
-        title.en: Force Readable Width
-        description: '即使关闭了 Obsidian 的「可读行长度」，也按上面的「内容宽度」限宽并居中'
-        description.en: 'Apply the content width above (and center it) even when Obsidian’s “Readable line length” is off.'
+        title: Force Readable Width
+        title.zh: 强制限宽
+        description: 'Apply the content width above (and center it) even when Obsidian’s “Readable line length” is off.'
+        description.zh: '即使关闭了 Obsidian 的「可读行长度」，也按上面的「内容宽度」限宽并居中'
         type: class-toggle
         default: false
     -
         id: line-height-normal
-        title: 正文行高
-        title.en: Body Line Height
-        description: 默认 1.7
-        description.en: Default 1.7
+        title: Body Line Height
+        title.zh: 正文行高
+        description: Default 1.7
+        description.zh: 默认 1.7
         type: variable-number-slider
         default: 1.7
         min: 1.3
@@ -879,17 +879,17 @@ settings:
 
     -
         id: onepage-layout
-        title: 布局
-        title.en: Layout
+        title: Layout
+        title.zh: 布局
         type: heading
         level: 1
         collapsed: true
     -
         id: onepage-sidebar-gap
-        title: 侧栏卡片留白
-        title.en: Sidebar Card Gap
-        description: '侧栏悬浮卡片与窗口边缘的间距（默认 8px）；0 = 贴边'
-        description.en: 'Gap between the floating sidebar cards and the window edge (default 8px); 0 = flush.'
+        title: Sidebar Card Gap
+        title.zh: 侧栏卡片留白
+        description: 'Gap between the floating sidebar cards and the window edge (default 8px); 0 = flush.'
+        description.zh: '侧栏悬浮卡片与窗口边缘的间距（默认 8px）；0 = 贴边'
         type: variable-number-slider
         default: 8
         min: 0
@@ -898,10 +898,10 @@ settings:
         format: px
     -
         id: onepage-radius-window
-        title: 侧栏卡片圆角
-        title.en: Sidebar Card Radius
-        description: '侧栏卡片的圆角（默认 8px）；0 = 直角'
-        description.en: 'Corner radius of the floating sidebar cards (default 8px); 0 = square.'
+        title: Sidebar Card Radius
+        title.zh: 侧栏卡片圆角
+        description: 'Corner radius of the floating sidebar cards (default 8px); 0 = square.'
+        description.zh: '侧栏卡片的圆角（默认 8px）；0 = 直角'
         type: variable-number-slider
         default: 8
         min: 0
@@ -910,49 +910,49 @@ settings:
         format: px
     -
         id: hover-ribbon
-        title: 悬停功能区
-        title.en: Hover Ribbon
-        description: 功能区平时隐藏，鼠标移到窗口左缘时浮现
-        description.en: The ribbon stays hidden until you hover the left window edge.
+        title: Hover Ribbon
+        title.zh: 悬停功能区
+        description: The ribbon stays hidden until you hover the left window edge.
+        description.zh: 功能区平时隐藏，鼠标移到窗口左缘时浮现
         type: class-toggle
         addCommand: true
     -
         id: hover-sidedock
-        title: 悬停侧边栏
-        title.en: Hover Sidebar
-        description: 折叠的侧边栏在鼠标移到窗口边缘时浮现
-        description.en: Reveal collapsed sidebars by hovering over window edges.
+        title: Hover Sidebar
+        title.zh: 悬停侧边栏
+        description: Reveal collapsed sidebars by hovering over window edges.
+        description.zh: 折叠的侧边栏在鼠标移到窗口边缘时浮现
         type: class-toggle
         addCommand: true
     -
         id: focus-view
-        title: 聚焦视图
-        title.en: Focus View
-        description: 两侧边栏都折叠时隐藏标签栏与表格标题栏
-        description.en: Hide tabs and the table title bar when both sidebars are collapsed.
+        title: Focus View
+        title.zh: 聚焦视图
+        description: Hide tabs and the table title bar when both sidebars are collapsed.
+        description.zh: 两侧边栏都折叠时隐藏标签栏与表格标题栏
         type: class-toggle
         addCommand: true
     -
         id: vault-switcher-always
-        title: 始终显示 Vault 选择
-        title.en: Always Show Vault Switcher
-        description: 默认关闭（左侧边栏底部 Vault 选择「悬停才显示」）；开启后常驻显示，无需悬停即可点击切换
-        description.en: Off by default (the vault switcher at the bottom of the left sidebar shows only on hover); on keeps it visible so you can switch vaults without hovering.
+        title: Always Show Vault Switcher
+        title.zh: 始终显示 Vault 选择
+        description: Off by default (the vault switcher at the bottom of the left sidebar shows only on hover); on keeps it visible so you can switch vaults without hovering.
+        description.zh: 默认关闭（左侧边栏底部 Vault 选择「悬停才显示」）；开启后常驻显示，无需悬停即可点击切换
         type: class-toggle
 
     -
         id: onepage-chrome
-        title: 标签页与状态栏（4）
-        title.en: Tabs & Status Bar (4)
+        title: Tabs & Status Bar (4)
+        title.zh: 标签页与状态栏（4）
         type: heading
         level: 2
         collapsed: true
     -
         id: onepage-tab-radius
-        title: 标签页圆角
-        title.en: Tab Radius
-        description: '主编辑器标签页的圆角（默认 6px）；0 = 直角'
-        description.en: 'Corner radius of editor tabs (default 6px); 0 = square.'
+        title: Tab Radius
+        title.zh: 标签页圆角
+        description: 'Corner radius of editor tabs (default 6px); 0 = square.'
+        description.zh: '主编辑器标签页的圆角（默认 6px）；0 = 直角'
         type: variable-number-slider
         default: 6
         min: 0
@@ -961,48 +961,48 @@ settings:
         format: px
     -
         id: status-bar-float
-        title: 始终显示状态栏
-        title.en: Always Show Status Bar
-        description: 开启后状态栏悬浮胶囊常驻展开显示，无需悬停即可看到内容；关闭则保持默认（平时折叠成细条，悬停展开）
-        description.en: Keep the floating status bar expanded so its content is always visible; off keeps the default (collapsed to a thin bar, expands on hover).
+        title: Always Show Status Bar
+        title.zh: 始终显示状态栏
+        description: Keep the floating status bar expanded so its content is always visible; off keeps the default (collapsed to a thin bar, expands on hover).
+        description.zh: 开启后状态栏悬浮胶囊常驻展开显示，无需悬停即可看到内容；关闭则保持默认（平时折叠成细条，悬停展开）
         type: class-toggle
         default: false
     -
         id: tab-icon
-        title: 关闭紧凑侧栏标签
-        title.en: Disable Compact Sidebar Tabs
-        description: 恢复侧边栏完整标签图标
-        description.en: Restore the full sidebar tab icons.
+        title: Disable Compact Sidebar Tabs
+        title.zh: 关闭紧凑侧栏标签
+        description: Restore the full sidebar tab icons.
+        description.zh: 恢复侧边栏完整标签图标
         type: class-toggle
     -
         id: nav-action-center
-        title: 关闭紧凑面板操作
-        title.en: Disable Compact Panel Actions
-        description: 恢复默认的面板操作按钮布局
-        description.en: Restore the default panel action button layout.
+        title: Disable Compact Panel Actions
+        title.zh: 关闭紧凑面板操作
+        description: Restore the default panel action button layout.
+        description.zh: 恢复默认的面板操作按钮布局
         type: class-toggle
     -
         id: onepage-demo
-        title: 演示
-        title.en: Demo
+        title: Demo
+        title.zh: 演示
         type: heading
         level: 1
         collapsed: true
     -
         id: demo-mode
-        title: 演示模式（投屏）
-        title.en: Demo Mode (Presenting)
-        description: 放大字号、隐藏侧栏/标签栏/状态栏, 一键切换纯阅读画布。可在 设置→快捷键 搜索「演示模式」绑定热键
-        description.en: Enlarge fonts and hide sidebars / tabs / status bar for a clean reading canvas. Bind a hotkey in Settings → Hotkeys by searching "Demo Mode".
+        title: Demo Mode (Presenting)
+        title.zh: 演示模式（投屏）
+        description: Enlarge fonts and hide sidebars / tabs / status bar for a clean reading canvas. Bind a hotkey in Settings → Hotkeys by searching "Demo Mode".
+        description.zh: 放大字号、隐藏侧栏/标签栏/状态栏, 一键切换纯阅读画布。可在 设置→快捷键 搜索「演示模式」绑定热键
         type: class-toggle
         addCommand: true
         default: false
     -
         id: onepage-demo-font
-        title: 演示模式字号
-        title.en: Demo Mode Font Size
-        description: 演示模式下的正文放大字号，标题按比例联动（默认 24px）
-        description.en: Enlarged body font size in demo mode; headings scale proportionally (default 24px).
+        title: Demo Mode Font Size
+        title.zh: 演示模式字号
+        description: Enlarged body font size in demo mode; headings scale proportionally (default 24px).
+        description.zh: 演示模式下的正文放大字号，标题按比例联动（默认 24px）
         type: variable-number-slider
         default: 24
         min: 16
@@ -1011,10 +1011,10 @@ settings:
         format: px
     -
         id: onepage-demo-line-width
-        title: 演示模式行宽
-        title.en: Demo Mode Line Width
-        description: '演示模式的行宽（默认 880px）。实际取它与「内容宽度」的较大者，调宽正文不会让演示反而变窄'
-        description.en: 'Line width in demo mode (default 880px). The larger of this and “Content Width” wins, so widening the body never narrows demo mode.'
+        title: Demo Mode Line Width
+        title.zh: 演示模式行宽
+        description: 'Line width in demo mode (default 880px). The larger of this and “Content Width” wins, so widening the body never narrows demo mode.'
+        description.zh: '演示模式的行宽（默认 880px）。实际取它与「内容宽度」的较大者，调宽正文不会让演示反而变窄'
         type: variable-number-slider
         default: 880
         min: 640
@@ -1024,83 +1024,83 @@ settings:
 
     -
         id: onepage-editor
-        title: 编辑器
-        title.en: Editor
+        title: Editor
+        title.zh: 编辑器
         type: heading
         level: 1
         collapsed: true
     -
         id: active-line-off
-        title: 关闭当前行高亮
-        title.en: Disable Active Line Highlight
+        title: Disable Active Line Highlight
+        title.zh: 关闭当前行高亮
         type: class-toggle
     -
         id: properties-collapsed
-        title: 属性面板默认收起（点击卡片展开）
-        title.en: Collapse Properties by Default (click to expand)
+        title: Collapse Properties by Default (click to expand)
+        title.zh: 属性面板默认收起（点击卡片展开）
         description: |
-            交互：默认收起（只留「属性」标题栏）；点击属性卡片展开并保持；再次点击卡片不会收起 —— 收起请点卡片以外的任意位置（点进属性行编辑不算）。状态不记忆：换笔记 / 重启回到收起；侧栏「属性」视图不受影响。
-
-            这是纯 CSS 的极限：想要「再点一次卡片才收起、点别处不收起」，请装 Fold Properties By Default 插件并关闭本开关（两者互斥）。
-            想彻底隐藏用 设置→编辑器→属性→隐藏。提示：本开关会生成同名命令，可绑快捷键随时切换。
-        description.en: |
             Behavior — collapsed by default (only the Properties heading shows); click the card to expand and it stays; clicking the card again does NOT collapse it — to collapse, click anywhere outside the card (editing a property row does not count). State is not remembered: it resets on note switch / restart. The sidebar Properties view is unaffected.
 
             This is the CSS limit: for “click the card again to collapse, clicking elsewhere keeps it open”, install the Fold Properties By Default plugin and turn this toggle off (mutually exclusive).
             To hide entirely use Settings → Editor → Properties → Hidden. Tip: this toggle also registers a command you can bind to a hotkey.
+        description.zh: |
+            交互：默认收起（只留「属性」标题栏）；点击属性卡片展开并保持；再次点击卡片不会收起 —— 收起请点卡片以外的任意位置（点进属性行编辑不算）。状态不记忆：换笔记 / 重启回到收起；侧栏「属性」视图不受影响。
+
+            这是纯 CSS 的极限：想要「再点一次卡片才收起、点别处不收起」，请装 Fold Properties By Default 插件并关闭本开关（两者互斥）。
+            想彻底隐藏用 设置→编辑器→属性→隐藏。提示：本开关会生成同名命令，可绑快捷键随时切换。
         type: class-toggle
 
     -
         id: zoom-off
-        title: 关闭媒体缩放
-        title.en: Disable Media Zoom
-        description: 点击图片不再放大预览
-        description.en: Clicking images no longer zooms into the preview.
+        title: Disable Media Zoom
+        title.zh: 关闭媒体缩放
+        description: Clicking images no longer zooms into the preview.
+        description.zh: 点击图片不再放大预览
         type: class-toggle
     -
         id: banner-off
-        title: 关闭横幅
-        title.en: Disable Banner
-        description: 关闭图片横幅（banner）特性
-        description.en: Disable the image banner feature.
+        title: Disable Banner
+        title.zh: 关闭横幅
+        description: Disable the image banner feature.
+        description.zh: 关闭图片横幅（banner）特性
         type: class-toggle
     -
         id: block-width-off
-        title: 关闭块宽
-        title.en: Disable Block Width
-        description: 关闭表格 / 图片等 wide / max / 100 宽块特性
-        description.en: Disable wide / max / 100 width blocks for tables, images, etc.
+        title: Disable Block Width
+        title.zh: 关闭块宽
+        description: Disable wide / max / 100 width blocks for tables, images, etc.
+        description.zh: 关闭表格 / 图片等 wide / max / 100 宽块特性
         type: class-toggle
     -
         id: media-width-fit
-        title: 关闭全宽元素
-        title.en: Disable Full-Width Elements
+        title: Disable Full-Width Elements
+        title.zh: 关闭全宽元素
         type: class-toggle
     -
         id: font-variant-off
-        title: 关闭字体特性
-        title.en: Disable Font Variants
-        description: 关闭连字与字体变体（ss01 / liga 等）
-        description.en: Disable ligatures and font variants (ss01 / liga, etc.).
+        title: Disable Font Variants
+        title.zh: 关闭字体特性
+        description: Disable ligatures and font variants (ss01 / liga, etc.).
+        description.zh: 关闭连字与字体变体（ss01 / liga 等）
         type: class-toggle
     -
         id: mode-switcher-off
-        title: 关闭快速模式切换
-        title.en: Disable Quick Mode Switcher
+        title: Disable Quick Mode Switcher
+        title.zh: 关闭快速模式切换
         type: class-toggle
     -
         id: onepage-interface
-        title: 界面
-        title.en: Interface
+        title: Interface
+        title.zh: 界面
         type: heading
         level: 1
         collapsed: true
     -
         id: font-ui-modifier
-        title: 界面字号
-        title.en: Interface Font Size
-        description: 微调界面文字大小
-        description.en: Fine-tune interface text size.
+        title: Interface Font Size
+        title.zh: 界面字号
+        description: Fine-tune interface text size.
+        description.zh: 微调界面文字大小
         type: variable-number-slider
         default: 0
         min: -8
@@ -1109,10 +1109,10 @@ settings:
         format: px
     -
         id: icon-size-modifier
-        title: 图标尺寸
-        title.en: Icon Size
-        description: 微调图标大小
-        description.en: Fine-tune icon size.
+        title: Icon Size
+        title.zh: 图标尺寸
+        description: Fine-tune icon size.
+        description.zh: 微调图标大小
         type: variable-number-slider
         default: 0
         min: -4
@@ -1121,36 +1121,36 @@ settings:
         format: px
     -
         id: clean-link-off
-        title: 链接下划线
-        title.en: Underlined Links
-        description: 始终给链接加下划线以提升可见性
-        description.en: Always underline links for improved visibility.
+        title: Underlined Links
+        title.zh: 链接下划线
+        description: Always underline links for improved visibility.
+        description.zh: 始终给链接加下划线以提升可见性
         type: class-toggle
     -
         id: onepage-a11y
-        title: 无障碍
-        title.en: Accessibility
+        title: Accessibility
+        title.zh: 无障碍
         type: heading
         level: 1
         collapsed: true
     -
         id: adaptive-mode-off
-        title: 关闭自适应模式
-        title.en: Disable Adaptive Mode
-        description: 禁止根据操作系统自动调整样式
-        description.en: Prevent automatic styling based on the operating system.
+        title: Disable Adaptive Mode
+        title.zh: 关闭自适应模式
+        description: Prevent automatic styling based on the operating system.
+        description.zh: 禁止根据操作系统自动调整样式
         type: class-toggle
     -
         id: reduce-contrast-change
-        title: 减少对比度变化
-        title.en: Reduce Contrast Change
-        description: 窗口失焦时减少对比度跳变
-        description.en: Minimize contrast shifts when the window loses focus.
+        title: Reduce Contrast Change
+        title.zh: 减少对比度变化
+        description: Minimize contrast shifts when the window loses focus.
+        description.zh: 窗口失焦时减少对比度跳变
         type: class-toggle
     -
         id: reduce-motion
-        title: 减少动效
-        title.en: Reduce Motion
+        title: Reduce Motion
+        title.zh: 减少动效
         type: class-toggle
 */
 
